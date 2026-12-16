@@ -3,32 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>(광고) 영상 속 상품 모음 · 포슬구마 · 150살 장보기 | 쿠팡 파트너스 활동으로 수수료를 받습니다</title>
-<meta name="description" content="이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 포슬구마·150살 장보기 영상에서 소개한 상품 모음.">
+<title>(광고) 영상 속 상품 모음 | 쿠팡 파트너스 활동으로 수수료를 받습니다</title>
+<meta name="description" content="이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 영상 끝에서 말한 번호로 상품을 찾아보세요.">
 <meta name="robots" content="noindex">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:"Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#f3f3f1;color:#161616;line-height:1.4}
 .wrap{max-width:480px;margin:0 auto;min-height:100vh}
 .notice{font-size:12px;color:#555;background:#fffbe6;border-bottom:1px solid #eee3b0;padding:10px 16px;line-height:1.5}
-.top{background:#fff;padding:18px 16px 14px;border-bottom:1px solid #e4e4e0}
-.brand{font-size:12px;color:#777}
-h1{font-size:22px;font-weight:800;margin-top:4px}
-.sub{font-size:13.5px;color:#444;margin-top:6px;line-height:1.5}
-.chips{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap}
-.chip{font:inherit;font-size:13px;padding:8px 13px;border-radius:999px;border:1px solid #d8d8d4;background:#fff;color:#333;cursor:pointer;min-height:36px}
-.chip[aria-pressed="true"]{background:#161616;color:#fff;border-color:#161616}
-.search{display:block;width:100%;margin-top:10px;border:1px solid #d8d8d4;border-radius:10px;padding:11px 12px;font:inherit;font-size:14px;background:#fff}
-.search:focus,.chip:focus-visible,.buy:focus-visible{outline:2px solid #ff4f8b;outline-offset:2px}
+.top{background:#fff;padding:18px 16px 16px;border-bottom:1px solid #e4e4e0;position:sticky;top:0;z-index:1}
+h1{font-size:22px;font-weight:800}
+.sub{font-size:14px;color:#444;margin-top:6px;line-height:1.5}
+.search{display:block;width:100%;margin-top:12px;border:2px solid #161616;border-radius:12px;padding:13px 14px;font:inherit;font-size:17px;background:#fff}
+.search:focus,.buy:focus-visible{outline:2px solid #ff4f8b;outline-offset:2px}
 .list{padding:12px 12px 24px;display:flex;flex-direction:column;gap:10px}
-.card{background:#fff;border:1px solid #e4e4e0;border-radius:14px;padding:14px}
-.meta{display:flex;align-items:center;gap:6px;font-size:11.5px;color:#777}
-.tag{font-weight:700;padding:3px 7px;border-radius:6px;font-size:11px}
-.t150{background:#ffe9e1;color:#c2410c}
-.tpo{background:#fde7f1;color:#be185d}
-.hook{font-size:13px;color:#555;margin-top:8px}
-.name{font-size:16px;font-weight:700;margin-top:3px;line-height:1.35}
-.buy{display:block;margin-top:11px;text-align:center;background:#ff4f8b;color:#fff;font-weight:700;font-size:14px;padding:11px 0;border-radius:10px;text-decoration:none}
+.card{background:#fff;border:1px solid #e4e4e0;border-radius:14px;padding:14px;display:grid;grid-template-columns:56px 1fr;gap:0 12px;align-items:center}
+.no{grid-row:1 / span 2;width:56px;height:56px;border-radius:12px;background:#161616;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:24px;line-height:1}
+.no small{font-size:10px;font-weight:600;margin-top:3px;opacity:.8}
+.hook{font-size:13px;color:#555}
+.name{font-size:16px;font-weight:700;margin-top:2px;line-height:1.35}
+.buy{grid-column:1 / span 2;display:block;margin-top:12px;text-align:center;background:#ff4f8b;color:#fff;font-weight:700;font-size:15px;padding:12px 0;border-radius:10px;text-decoration:none}
 .empty{text-align:center;color:#777;font-size:14px;padding:30px 10px}
 .foot{font-size:11px;color:#999;text-align:center;padding:0 16px 24px;line-height:1.6}
 </style>
@@ -37,55 +31,47 @@ h1{font-size:22px;font-weight:800;margin-top:4px}
 <div class="wrap">
   <p class="notice">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
   <header class="top">
-    <div class="brand">포슬구마 · 150살 장보기</div>
     <h1>(광고) 영상 속 상품 모음</h1>
-    <p class="sub">영상에서 소개한 상품을 모아 뒀어요. 영상 제목이나 상품 이름으로 찾아보세요.</p>
-    <div class="chips" role="group" aria-label="채널 고르기">
-      <button class="chip" type="button" data-ch="all" aria-pressed="true">전체</button>
-      <button class="chip" type="button" data-ch="150" aria-pressed="false">150살 장보기</button>
-      <button class="chip" type="button" data-ch="po" aria-pressed="false">포슬구마</button>
-    </div>
-    <label for="q" class="brand" style="display:block;margin-top:12px">찾기</label>
-    <input id="q" class="search" type="search" placeholder="예: 렌틸콩, 가습기" autocomplete="off">
+    <p class="sub">영상 끝에서 말한 <b>번호</b>를 넣으면 바로 나와요. 맨 위가 가장 최근 영상이에요.</p>
+    <label for="q" style="position:absolute;left:-9999px">번호나 상품 이름</label>
+    <input id="q" class="search" type="search" inputmode="search" placeholder="번호 입력 (예: 10)" autocomplete="off">
   </header>
   <main class="list" id="list" aria-live="polite"></main>
   <p class="foot">가격과 재고는 쿠팡에서 바뀔 수 있어요.<br>쿠팡 파트너스 활동으로 수수료를 받지만, 사시는 값은 같아요.</p>
 </div>
 <script>
-// 새 상품은 맨 위에 한 줄 추가해요. ch: "150" = 150살 장보기, "po" = 포슬구마
+// 새 상품은 맨 위에 한 줄 추가해요. 번호(no)는 마지막 번호 + 1, 한 번 쓴 번호는 다시 쓰지 않아요.
 const ITEMS = [
-  {ch:"150", hook:"닭가슴살보다 철 6배", name:"두보식품 바른곡물 렌틸콩 2kg", url:"https://link.coupang.com/a/jqKlRcHv2G"},
-  {ch:"po",  hook:"가습기", name:"홈플래닛 초음파 가습기 4L", url:"https://link.coupang.com/a/jwRg1fQgoK"},
-  {ch:"150", hook:"감자칩 대신 30g", name:"곰곰 고소한 구운 아몬드 400g", url:"https://link.coupang.com/a/jqKnluBz3c"},
-  {ch:"po",  hook:"핫팩", name:"해피데이 국산 포켓용 핫팩 100g", url:"https://link.coupang.com/a/jr0ZaX1z7Q"},
-  {ch:"150", hook:"흰쌀밥보다 식이섬유 6배", name:"두보식품 국산 강진 귀리쌀 2kg", url:"https://link.coupang.com/a/jqKpoAmgSa"},
-  {ch:"po",  hook:"창문 외풍", name:"국산 끼우는 문풍지", url:"https://link.coupang.com/a/jrLAxkk0Ki"},
-  {ch:"150", hook:"닭가슴살 대신", name:"해맑은푸드 황태채 실속형 200g", url:"https://link.coupang.com/a/jqKj26qmL6"},
-  {ch:"po",  hook:"부모님 댁 욕실", name:"물 빠짐 튜브형 미끄럼 방지 욕실매트", url:"https://link.coupang.com/a/jqNFcFuvwi"},
-  {ch:"po",  hook:"보습크림 추천", name:"세타필 모이스춰라이징 크림 226g", url:"https://link.coupang.com/a/jm65Jj4q6e"},
-  {ch:"po",  hook:"전기매트 추천", name:"곰표한일 탄소매트 MSP-C100GY", url:"https://link.coupang.com/a/jlm0pDZfNI"}
+  {no:10, hook:"닭가슴살보다 철 6배", name:"두보식품 바른곡물 렌틸콩 2kg", url:"https://link.coupang.com/a/jqKlRcHv2G"},
+  {no:9,  hook:"가습기", name:"홈플래닛 초음파 가습기 4L", url:"https://link.coupang.com/a/jwRg1fQgoK"},
+  {no:8,  hook:"감자칩 대신 30g", name:"곰곰 고소한 구운 아몬드 400g", url:"https://link.coupang.com/a/jqKnluBz3c"},
+  {no:7,  hook:"핫팩", name:"해피데이 국산 포켓용 핫팩 100g", url:"https://link.coupang.com/a/jr0ZaX1z7Q"},
+  {no:6,  hook:"흰쌀밥보다 식이섬유 6배", name:"두보식품 국산 강진 귀리쌀 2kg", url:"https://link.coupang.com/a/jqKpoAmgSa"},
+  {no:5,  hook:"창문 외풍", name:"국산 끼우는 문풍지", url:"https://link.coupang.com/a/jrLAxkk0Ki"},
+  {no:4,  hook:"닭가슴살 대신", name:"해맑은푸드 황태채 실속형 200g", url:"https://link.coupang.com/a/jqKj26qmL6"},
+  {no:3,  hook:"부모님 댁 욕실", name:"물 빠짐 튜브형 미끄럼 방지 욕실매트", url:"https://link.coupang.com/a/jqNFcFuvwi"},
+  {no:2,  hook:"보습크림 추천", name:"세타필 모이스춰라이징 크림 226g", url:"https://link.coupang.com/a/jm65Jj4q6e"},
+  {no:1,  hook:"전기매트 추천", name:"곰표한일 탄소매트 MSP-C100GY", url:"https://link.coupang.com/a/jlm0pDZfNI"}
 ];
-const CH = {"150":["150살 장보기","t150"], "po":["포슬구마","tpo"]};
-let cur = "all";
 const list = document.getElementById("list"), q = document.getElementById("q");
 function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
 function draw(){
-  const k = q.value.trim().toLowerCase();
-  const rows = ITEMS.filter(i => (cur==="all"||i.ch===cur) && (!k || (i.hook+" "+i.name).toLowerCase().includes(k)));
+  const k = q.value.trim().toLowerCase().replace(/번$/,"");
+  const rows = !k ? ITEMS : /^\d+$/.test(k)
+    ? ITEMS.filter(i => String(i.no) === k)
+    : ITEMS.filter(i => (i.hook+" "+i.name).toLowerCase().includes(k));
   list.innerHTML = rows.length ? rows.map(i => `
-    <article class="card">
-      <div class="meta"><span class="tag ${CH[i.ch][1]}">${CH[i.ch][0]}</span></div>
+    <article class="card" id="n${i.no}">
+      <div class="no">${i.no}<small>번</small></div>
       <p class="hook">${esc(i.hook)}</p>
       <h2 class="name">${esc(i.name)}</h2>
       <a class="buy" href="${i.url}" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
-    </article>`).join("") : `<p class="empty">찾는 상품이 없어요. 다른 말로 찾아보세요.</p>`;
+    </article>`).join("") : `<p class="empty">${esc(q.value)}번 상품이 없어요. 번호를 다시 확인해 주세요.</p>`;
 }
-document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
-  cur = b.dataset.ch;
-  document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x===b ? "true" : "false"));
-  draw();
-}));
 q.addEventListener("input", draw);
+// 주소 끝에 #10 처럼 붙이면 그 번호만 보여 줘요.
+const h = location.hash.replace("#","").replace(/^n/,"");
+if (/^\d+$/.test(h)) q.value = h;
 draw();
 </script>
 </body>
