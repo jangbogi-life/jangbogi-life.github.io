@@ -3,69 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>(광고) 영상 속 상품 모음 | 쿠팡 파트너스 활동으로 수수료를 받습니다</title>
-<meta name="description" content="이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 영상 끝에서 말한 번호로 상품을 찾아보세요.">
+<title>(광고) 장보기 라이프 | 영상 속 상품 모음 · 쿠팡 파트너스 활동으로 수수료를 받습니다</title>
+<meta name="description" content="이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 포슬구마·150살 장보기 영상에서 소개한 상품을 번호로 찾아보세요.">
 <meta name="robots" content="noindex">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#f3f3f1;color:#161616;line-height:1.4}
-.wrap{max-width:480px;margin:0 auto;min-height:100vh}
-.notice{font-size:12px;color:#555;background:#fffbe6;border-bottom:1px solid #eee3b0;padding:10px 16px;line-height:1.5}
-.top{background:#fff;padding:18px 16px 16px;border-bottom:1px solid #e4e4e0;position:sticky;top:0;z-index:1}
-h1{font-size:22px;font-weight:800}
-.sub{font-size:14px;color:#444;margin-top:6px;line-height:1.5}
-.search{display:block;width:100%;margin-top:12px;border:2px solid #161616;border-radius:12px;padding:13px 14px;font:inherit;font-size:17px;background:#fff}
-.search:focus,.buy:focus-visible{outline:2px solid #ff4f8b;outline-offset:2px}
-.list{padding:12px 12px 24px;display:flex;flex-direction:column;gap:10px}
-.card{background:#fff;border:1px solid #e4e4e0;border-radius:14px;padding:14px;display:grid;grid-template-columns:56px 1fr;gap:0 12px;align-items:center}
-.no{grid-row:1 / span 2;width:56px;height:56px;border-radius:12px;background:#161616;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:24px;line-height:1}
+body{font-family:"Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#fff;color:#111;line-height:1.4}
+.wrap{max-width:480px;margin:0 auto;min-height:100vh;background:#fff}
+.notice{font-size:12px;color:#555;background:#fffbe6;border-bottom:1px solid #eee3b0;padding:9px 16px;line-height:1.5}
+.ad{display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:1px 5px;margin-right:4px;background:#e53935;color:#fff}
+.banner{padding:22px 18px 20px;border-bottom:1px solid #eee}
+.brand{font-size:12px;font-weight:700;letter-spacing:.08em;color:#e53935}
+.head{font-size:25px;font-weight:900;line-height:1.25;margin-top:6px;word-break:keep-all}
+.head span{background:linear-gradient(transparent 62%,#ffe08a 62%)}
+.lead{font-size:14px;margin-top:8px;line-height:1.5;word-break:keep-all;color:#333}
+.ch{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.chip{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;border-radius:999px;padding:4px 12px 4px 4px;text-decoration:none;background:#f4f4f4;color:#111}
+.chip img{width:26px;height:26px;border-radius:50%;object-fit:cover}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 12px 0}
+.t{background:#fafafa;border:1px solid #ececec;border-radius:12px;padding:10px 6px;text-align:center}
+.t b{display:block;font-size:13px;font-weight:800}
+.t span{display:block;font-size:11px;color:#666;margin-top:2px;line-height:1.35;word-break:keep-all}
+.top{padding:14px 12px 4px;background:#fff;position:sticky;top:0;z-index:1}
+.search{display:block;width:100%;border:2px solid #111;border-radius:12px;padding:13px 14px;font:inherit;font-size:17px;background:#fff}
+.search:focus,.buy:focus-visible,.chip:focus-visible{outline:2px solid #e53935;outline-offset:2px}
+.how{font-size:13px;color:#555;margin:8px 2px 0}
+.list{padding:10px 12px 24px;display:flex;flex-direction:column;gap:10px}
+.card{background:#fff;border:1px solid #ececec;border-radius:14px;padding:14px;display:grid;grid-template-columns:56px 1fr;gap:0 12px;align-items:center}
+.no{grid-row:1 / span 2;width:56px;height:56px;border-radius:12px;background:#111;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:24px;line-height:1}
 .no small{font-size:10px;font-weight:600;margin-top:3px;opacity:.8}
 .hook{font-size:13px;color:#555}
+.tag{font-size:11px;font-weight:700;border-radius:4px;padding:1px 5px;margin-left:4px;background:#f1f1f1;color:#444}
 .name{font-size:16px;font-weight:700;margin-top:2px;line-height:1.35}
-.buy{grid-column:1 / span 2;display:block;margin-top:12px;text-align:center;background:#ff4f8b;color:#fff;font-weight:700;font-size:15px;padding:12px 0;border-radius:10px;text-decoration:none}
+.buy{grid-column:1 / span 2;display:block;margin-top:12px;text-align:center;background:#e53935;color:#fff;font-weight:700;font-size:15px;padding:12px 0;border-radius:10px;text-decoration:none}
 .empty{text-align:center;color:#777;font-size:14px;padding:30px 10px}
 .foot{font-size:11px;color:#999;text-align:center;padding:0 16px 24px;line-height:1.6}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <p class="notice">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-  <header class="top">
-    <h1>(광고) 영상 속 상품 모음</h1>
-    <p class="sub">영상 끝에서 말한 <b>번호</b>를 넣으면 바로 나와요. 맨 위가 가장 최근 영상이에요.</p>
+  <p class="notice"><span class="ad">광고</span>이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+
+  <section class="banner">
+    <p class="brand">JANGBOGI LIFE · 장보기 라이프</p>
+    <h1 class="head">후기로 검증된 <span>살림템·먹거리</span>만 골라 담았어요</h1>
+    <p class="lead">구매 후기가 많은 상품을 같은 양 기준으로 비교해서, 영상에서 소개한 것만 모았어요.</p>
+    <div class="ch">
+      <a class="chip" href="https://www.youtube.com/channel/UCDQlnc0tRedv8NQR1Kl0HJg" target="_blank" rel="noopener"><img src="posul.png" alt="">포슬구마 · 생활템</a>
+      <a class="chip" href="https://www.youtube.com/channel/UCVdsUmWZN7bZp-EPuuaERpw" target="_blank" rel="noopener"><img src="jangbogi.jpg" alt="">150살 장보기 · 먹거리</a>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="t"><b>후기 먼저</b><span>구매 후기가 쌓인 상품만</span></div>
+    <div class="t"><b>직접 비교</b><span>같은 양 기준으로 가격 비교</span></div>
+    <div class="t"><b>영상 그대로</b><span>영상에서 소개한 그 상품</span></div>
+  </div>
+
+  <div class="top">
     <label for="q" style="position:absolute;left:-9999px">번호나 상품 이름</label>
-    <input id="q" class="search" type="search" inputmode="search" placeholder="번호 입력 (예: 10)" autocomplete="off">
-  </header>
+    <input id="q" class="search" type="search" inputmode="search" placeholder="영상 끝 번호 입력 (예: 11)" autocomplete="off">
+    <p class="how">영상 끝에서 말한 <b>번호</b>를 넣으면 바로 나와요. 맨 위가 가장 최근 영상이에요.</p>
+  </div>
   <main class="list" id="list" aria-live="polite"></main>
-  <p class="foot">가격과 재고는 쿠팡에서 바뀔 수 있어요.<br>쿠팡 파트너스 활동으로 수수료를 받지만, 사시는 값은 같아요.</p>
+  <p class="foot">가격과 재고는 쿠팡에서 바뀔 수 있어요.<br>쿠팡 파트너스 활동으로 수수료를 받지만, 사시는 값은 같아요.<br>마지막 업데이트 <span id="upd">2026.12.19</span></p>
 </div>
 <script>
 // 새 상품은 맨 위에 한 줄 추가해요. 번호(no)는 마지막 번호 + 1, 한 번 쓴 번호는 다시 쓰지 않아요.
+// ch는 "포슬구마" 또는 "150살". 넣을 때 맨 아래 '마지막 업데이트' 날짜(id="upd")도 오늘로 바꿔요.
 const ITEMS = [
-  {no:12, hook:"바나나 대신 20g", name:"대구농산 건강한밥상 국산 특 서리태 1kg", url:"https://link.coupang.com/a/jqKoBT0Hng"},
-  {no:11, hook:"옷장 제습제", name:"홈플래닛 습기제거제 260g 24개", url:"https://link.coupang.com/a/jArUzeM3Ma"},
-  {no:10, hook:"닭가슴살보다 철 6배", name:"두보식품 바른곡물 렌틸콩 2kg", url:"https://link.coupang.com/a/jqKlRcHv2G"},
-  {no:9,  hook:"가습기", name:"홈플래닛 초음파 가습기 4L", url:"https://link.coupang.com/a/jwRg1fQgoK"},
-  {no:8,  hook:"감자칩 대신 30g", name:"곰곰 고소한 구운 아몬드 400g", url:"https://link.coupang.com/a/jqKnluBz3c"},
-  {no:7,  hook:"핫팩", name:"해피데이 국산 포켓용 핫팩 100g", url:"https://link.coupang.com/a/jr0ZaX1z7Q"},
-  {no:6,  hook:"흰쌀밥보다 식이섬유 6배", name:"두보식품 국산 강진 귀리쌀 2kg", url:"https://link.coupang.com/a/jqKpoAmgSa"},
-  {no:5,  hook:"창문 외풍", name:"국산 끼우는 문풍지", url:"https://link.coupang.com/a/jrLAxkk0Ki"},
-  {no:4,  hook:"닭가슴살 대신", name:"해맑은푸드 황태채 실속형 200g", url:"https://link.coupang.com/a/jqKj26qmL6"},
-  {no:3,  hook:"부모님 댁 욕실", name:"물 빠짐 튜브형 미끄럼 방지 욕실매트", url:"https://link.coupang.com/a/jqNFcFuvwi"},
-  {no:2,  hook:"보습크림 추천", name:"세타필 모이스춰라이징 크림 226g", url:"https://link.coupang.com/a/jm65Jj4q6e"},
-  {no:1,  hook:"전기매트 추천", name:"곰표한일 탄소매트 MSP-C100GY", url:"https://link.coupang.com/a/jlm0pDZfNI"}
+  {no:12, ch:"150살",   hook:"바나나 대신 20g", name:"대구농산 건강한밥상 국산 특 서리태 1kg", url:"https://link.coupang.com/a/jqKoBT0Hng"},
+  {no:11, ch:"포슬구마", hook:"옷장 제습제", name:"홈플래닛 습기제거제 260g 24개", url:"https://link.coupang.com/a/jArUzeM3Ma"},
+  {no:10, ch:"150살",   hook:"닭가슴살보다 철 6배", name:"두보식품 바른곡물 렌틸콩 2kg", url:"https://link.coupang.com/a/jqKlRcHv2G"},
+  {no:9,  ch:"포슬구마", hook:"가습기", name:"홈플래닛 초음파 가습기 4L", url:"https://link.coupang.com/a/jwRg1fQgoK"},
+  {no:8,  ch:"150살",   hook:"감자칩 대신 30g", name:"곰곰 고소한 구운 아몬드 400g", url:"https://link.coupang.com/a/jqKnluBz3c"},
+  {no:7,  ch:"포슬구마", hook:"핫팩", name:"해피데이 국산 포켓용 핫팩 100g", url:"https://link.coupang.com/a/jr0ZaX1z7Q"},
+  {no:6,  ch:"150살",   hook:"흰쌀밥보다 식이섬유 6배", name:"두보식품 국산 강진 귀리쌀 2kg", url:"https://link.coupang.com/a/jqKpoAmgSa"},
+  {no:5,  ch:"포슬구마", hook:"창문 외풍", name:"국산 끼우는 문풍지", url:"https://link.coupang.com/a/jrLAxkk0Ki"},
+  {no:4,  ch:"150살",   hook:"닭가슴살 대신", name:"해맑은푸드 황태채 실속형 200g", url:"https://link.coupang.com/a/jqKj26qmL6"},
+  {no:3,  ch:"포슬구마", hook:"부모님 댁 욕실", name:"물 빠짐 튜브형 미끄럼 방지 욕실매트", url:"https://link.coupang.com/a/jqNFcFuvwi"},
+  {no:2,  ch:"포슬구마", hook:"보습크림 추천", name:"세타필 모이스춰라이징 크림 226g", url:"https://link.coupang.com/a/jm65Jj4q6e"},
+  {no:1,  ch:"포슬구마", hook:"전기매트 추천", name:"곰표한일 탄소매트 MSP-C100GY", url:"https://link.coupang.com/a/jlm0pDZfNI"}
 ];
 const list = document.getElementById("list"), q = document.getElementById("q");
-function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function esc(s){return String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
 function draw(){
   const k = q.value.trim().toLowerCase().replace(/번$/,"");
   const rows = !k ? ITEMS : /^\d+$/.test(k)
     ? ITEMS.filter(i => String(i.no) === k)
-    : ITEMS.filter(i => (i.hook+" "+i.name).toLowerCase().includes(k));
+    : ITEMS.filter(i => (i.hook+" "+i.name+" "+(i.ch||"")).toLowerCase().includes(k));
   list.innerHTML = rows.length ? rows.map(i => `
     <article class="card" id="n${i.no}">
       <div class="no">${i.no}<small>번</small></div>
-      <p class="hook">${esc(i.hook)}</p>
+      <p class="hook">${esc(i.hook)}${i.ch ? `<span class="tag">${esc(i.ch)}</span>` : ""}</p>
       <h2 class="name">${esc(i.name)}</h2>
       <a class="buy" href="${i.url}" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
     </article>`).join("") : `<p class="empty">${esc(q.value)}번 상품이 없어요. 번호를 다시 확인해 주세요.</p>`;
